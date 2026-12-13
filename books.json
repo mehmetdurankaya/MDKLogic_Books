@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "dir": "hafizaya-baglanan-zeka",
+      "title": "Hafızaya Bağlanan Zekâ",
+      "primary": "tr",
+      "titles": {
+        "tr": "Hafızaya Bağlanan Zekâ",
+        "en": "Intelligence That Remembers"
+      },
+      "langs": [
+        "en",
+        "tr"
+      ],
+      "chapters": 18,
+      "exercises": 9
+    }
+  ]
+}
