@@ -143,6 +143,22 @@ the wrong reason. And when the source changes, the answer breaks too.
 
 - [mdklogic.com](https://mdklogic.com)
 
+## Code
+
+All code in one folder: [`code/`](code/README.md) — **54 Python files**, 9 chapters.
+
+| Chapter | Python | Folder |
+|---|---|---|
+| 3. The Context Window: How Big Is Intelligence's Desk? | 1 | [`code/en/chapter-03/`](code/en/chapter-03/) |
+| 7. The Memory's Cupboard: Vector Databases | 1 | [`code/en/chapter-07/`](code/en/chapter-07/) |
+| 8. The First Working System: Memory in Thirty Lines | 8 | [`code/en/chapter-08/`](code/en/chapter-08/) |
+| 9. Finding the Right Chunk: Retrieval Quality | 4 | [`code/en/chapter-09/`](code/en/chapter-09/) |
+| 10. What We Hand the Model: Prompt and Grounding | 1 | [`code/en/chapter-10/`](code/en/chapter-10/) |
+| 11. Two Searches at Once: Hybrid Retrieval and Re-ranking | 6 | [`code/en/chapter-11/`](code/en/chapter-11/) |
+| 12. "It Works Fine" Is Not Enough: Evaluation | 2 | [`code/en/chapter-12/`](code/en/chapter-12/) |
+| 14. Privacy, Security and Copyright | 3 | [`code/en/chapter-14/`](code/en/chapter-14/) |
+| 15. The Map of Relations: Graph RAG | 1 | [`code/en/chapter-15/`](code/en/chapter-15/) |
+
 ## Copyright and license
 
 © 2026 Mehmet Duran Kaya. Tüm hakları saklıdır.

@@ -145,6 +145,22 @@ değiştiğinde cevap da bozulur.
 
 - [mdklogic.com](https://mdklogic.com)
 
+## Kod
+
+Kodun tamamı klasörde: [`code/`](code/README.md) — **54 Python dosyası**, 9 bölüm.
+
+| Bölüm | Python | Klasör |
+|---|---|---|
+| 3. Bağlam Penceresi: Zekânın Masası Ne Kadar Büyük? | 1 | [`code/bolum-03/`](code/bolum-03/) |
+| 7. Hafızanın Dolabı: Vektör Veritabanları | 1 | [`code/bolum-07/`](code/bolum-07/) |
+| 8. İlk Çalışan Sistem: Otuz Satırda Hafıza | 8 | [`code/bolum-08/`](code/bolum-08/) |
+| 9. Doğru Parçayı Bulmak: Getirme Kalitesi | 4 | [`code/bolum-09/`](code/bolum-09/) |
+| 10. Modelin Eline Ne Veriyoruz: Prompt ve Dayanak | 1 | [`code/bolum-10/`](code/bolum-10/) |
+| 11. İki Arama Birden: Hibrit Getirme ve Yeniden Sıralama | 6 | [`code/bolum-11/`](code/bolum-11/) |
+| 12. "İyi Çalışıyor" Demek Yetmez: Değerlendirme | 2 | [`code/bolum-12/`](code/bolum-12/) |
+| 14. Gizlilik, Güvenlik ve Telif | 3 | [`code/bolum-14/`](code/bolum-14/) |
+| 15. İlişkilerin Haritası: Grafik RAG | 1 | [`code/bolum-15/`](code/bolum-15/) |
+
 ## Telif ve lisans
 
 © 2026 Mehmet Duran Kaya. Tüm hakları saklıdır.

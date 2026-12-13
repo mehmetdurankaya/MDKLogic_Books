@@ -6,10 +6,10 @@
 
 Kitaplar, alıştırmalar ve örnek kodlar.
 
-| Kitap | Dil | Bölüm | Alıştırma |
-|---|---|---|---|
-| [Hafızaya Bağlanan Zekâ](hafizaya-baglanan-zeka/README.md) | Türkçe / English | 18 | 9 |
+| Kitap | Dil | Bölüm | Alıştırma | Kod |
+|---|---|---|---|---|
+| [Hafızaya Bağlanan Zekâ](hafizaya-baglanan-zeka/README.md) | Türkçe / English | 18 | 9 | 54 |
 
-Her kitabın klasöründe kapağı, künyesi, içindekileri ve **kitaptaki tüm alıştırmaları** bulabilirsiniz.
+Her kitabın klasöründe kapağı, künyesi, içindekileri, **kitaptaki tüm alıştırmalar** ve **tüm Python kodları** (`code/`) bulunur.
 
 <p align="center"><sub>MDKLogic · <a href="https://mdklogic.com">mdklogic.com</a></sub></p>
