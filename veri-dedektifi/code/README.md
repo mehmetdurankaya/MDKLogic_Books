@@ -117,99 +117,99 @@ Toplam dosya: **96** (tr: 48, en: 48)
 
 ### The Detective's Kit: Installing Python
 
-- [`chapter-00/00-01-checking-the-installation.py`](chapter-00/00-01-checking-the-installation.py) — Checking the installation
-- [`chapter-00/00-02-first-table-verifying-the-installation.py`](chapter-00/00-02-first-table-verifying-the-installation.py) — First table: verifying the installation
+- [`en/chapter-00/00-01-checking-the-installation.py`](en/chapter-00/00-01-checking-the-installation.py) — Checking the installation
+- [`en/chapter-00/00-02-first-table-verifying-the-installation.py`](en/chapter-00/00-02-first-table-verifying-the-installation.py) — First table: verifying the installation
 
 ### Chapter 1 — Who Is a Data Detective?
 
-- [`chapter-01/01-01-checking-the-environment.py`](chapter-01/01-01-checking-the-environment.py) — Checking the environment
-- [`chapter-01/01-02-building-a-small-table.py`](chapter-01/01-02-building-a-small-table.py) — Building a small table
+- [`en/chapter-01/01-01-checking-the-environment.py`](en/chapter-01/01-01-checking-the-environment.py) — Checking the environment
+- [`en/chapter-01/01-02-building-a-small-table.py`](en/chapter-01/01-02-building-a-small-table.py) — Building a small table
 
 ### Chapter 2 — Getting to Know Data
 
-- [`chapter-02/02-01-three-cities-three-months.py`](chapter-02/02-01-three-cities-three-months.py) — Three cities, three months
-- [`chapter-02/02-02-looking-at-column-types.py`](chapter-02/02-02-looking-at-column-types.py) — Looking at column types
-- [`chapter-02/02-03-summary-statistics.py`](chapter-02/02-03-summary-statistics.py) — Summary statistics
-- [`chapter-02/02-04-wide-table-single-axis.py`](chapter-02/02-04-wide-table-single-axis.py) — Wide table, single axis
+- [`en/chapter-02/02-01-three-cities-three-months.py`](en/chapter-02/02-01-three-cities-three-months.py) — Three cities, three months
+- [`en/chapter-02/02-02-looking-at-column-types.py`](en/chapter-02/02-02-looking-at-column-types.py) — Looking at column types
+- [`en/chapter-02/02-03-summary-statistics.py`](en/chapter-02/02-03-summary-statistics.py) — Summary statistics
+- [`en/chapter-02/02-04-wide-table-single-axis.py`](en/chapter-02/02-04-wide-table-single-axis.py) — Wide table, single axis
 
 ### Chapter 3 — The Average Lie
 
-- [`chapter-03/03-01-mean-median-and-mode.py`](chapter-03/03-01-mean-median-and-mode.py) — Mean, median and mode
-- [`chapter-03/03-02-how-many-people-exceed-the-mean.py`](chapter-03/03-02-how-many-people-exceed-the-mean.py) — How many people exceed the mean?
-- [`chapter-03/03-03-weighted-average.py`](chapter-03/03-03-weighted-average.py) — Weighted average
+- [`en/chapter-03/03-01-mean-median-and-mode.py`](en/chapter-03/03-01-mean-median-and-mode.py) — Mean, median and mode
+- [`en/chapter-03/03-02-how-many-people-exceed-the-mean.py`](en/chapter-03/03-02-how-many-people-exceed-the-mean.py) — How many people exceed the mean?
+- [`en/chapter-03/03-03-weighted-average.py`](en/chapter-03/03-03-weighted-average.py) — Weighted average
 
 ### Chapter 4 — Distributions: The Shape of Data
 
-- [`chapter-04/04-01-generating-a-normal-distribution.py`](chapter-04/04-01-generating-a-normal-distribution.py) — Generating a normal distribution
-- [`chapter-04/04-02-quartiles-and-outlier-fences.py`](chapter-04/04-02-quartiles-and-outlier-fences.py) — Quartiles and outlier fences
-- [`chapter-04/04-03-the-68-95-99-7-rule.py`](chapter-04/04-03-the-68-95-99-7-rule.py) — The 68-95-99.7 rule
-- [`chapter-04/04-04-same-mean-different-shape.py`](chapter-04/04-04-same-mean-different-shape.py) — Same mean, different shape
+- [`en/chapter-04/04-01-generating-a-normal-distribution.py`](en/chapter-04/04-01-generating-a-normal-distribution.py) — Generating a normal distribution
+- [`en/chapter-04/04-02-quartiles-and-outlier-fences.py`](en/chapter-04/04-02-quartiles-and-outlier-fences.py) — Quartiles and outlier fences
+- [`en/chapter-04/04-03-the-68-95-99-7-rule.py`](en/chapter-04/04-03-the-68-95-99-7-rule.py) — The 68-95-99.7 rule
+- [`en/chapter-04/04-04-same-mean-different-shape.py`](en/chapter-04/04-04-same-mean-different-shape.py) — Same mean, different shape
 
 ### Chapter 5 — Probability: The Language of Uncertainty
 
-- [`chapter-05/05-01-is-the-die-really-fair.py`](chapter-05/05-01-is-the-die-really-fair.py) — Is the die really fair?
-- [`chapter-05/05-02-if-the-test-is-positive-are-we-sick.py`](chapter-05/05-02-if-the-test-is-positive-are-we-sick.py) — If the test is positive, are we sick?
+- [`en/chapter-05/05-01-is-the-die-really-fair.py`](en/chapter-05/05-01-is-the-die-really-fair.py) — Is the die really fair?
+- [`en/chapter-05/05-02-if-the-test-is-positive-are-we-sick.py`](en/chapter-05/05-02-if-the-test-is-positive-are-we-sick.py) — If the test is positive, are we sick?
 
 ### Chapter 6 — From Sample to Population
 
-- [`chapter-06/06-01-the-central-limit-theorem.py`](chapter-06/06-01-the-central-limit-theorem.py) — The central limit theorem
-- [`chapter-06/06-02-confidence-interval.py`](chapter-06/06-02-confidence-interval.py) — Confidence interval
+- [`en/chapter-06/06-01-the-central-limit-theorem.py`](en/chapter-06/06-01-the-central-limit-theorem.py) — The central limit theorem
+- [`en/chapter-06/06-02-confidence-interval.py`](en/chapter-06/06-02-confidence-interval.py) — Confidence interval
 
 ### Chapter 7 — Hypothesis Testing: Chance or Real?
 
-- [`chapter-07/07-01-comparing-two-groups.py`](chapter-07/07-01-comparing-two-groups.py) — Comparing two groups
-- [`chapter-07/07-02-effect-size.py`](chapter-07/07-02-effect-size.py) — Effect size
-- [`chapter-07/07-03-p-value-when-there-is-no-difference.py`](chapter-07/07-03-p-value-when-there-is-no-difference.py) — p<0.05 when there is no difference
+- [`en/chapter-07/07-01-comparing-two-groups.py`](en/chapter-07/07-01-comparing-two-groups.py) — Comparing two groups
+- [`en/chapter-07/07-02-effect-size.py`](en/chapter-07/07-02-effect-size.py) — Effect size
+- [`en/chapter-07/07-03-p-value-when-there-is-no-difference.py`](en/chapter-07/07-03-p-value-when-there-is-no-difference.py) — p<0.05 when there is no difference
 
 ### Chapter 8 — Correlation: Those Who Walk Together
 
-- [`chapter-08/08-01-the-correlation-coefficient.py`](chapter-08/08-01-the-correlation-coefficient.py) — The correlation coefficient
-- [`chapter-08/08-02-what-one-outlier-does.py`](chapter-08/08-02-what-one-outlier-does.py) — What one outlier does
-- [`chapter-08/08-03-a-curved-relationship.py`](chapter-08/08-03-a-curved-relationship.py) — A curved relationship
-- [`chapter-08/08-04-partial-correlation.py`](chapter-08/08-04-partial-correlation.py) — Partial correlation
+- [`en/chapter-08/08-01-the-correlation-coefficient.py`](en/chapter-08/08-01-the-correlation-coefficient.py) — The correlation coefficient
+- [`en/chapter-08/08-02-what-one-outlier-does.py`](en/chapter-08/08-02-what-one-outlier-does.py) — What one outlier does
+- [`en/chapter-08/08-03-a-curved-relationship.py`](en/chapter-08/08-03-a-curved-relationship.py) — A curved relationship
+- [`en/chapter-08/08-04-partial-correlation.py`](en/chapter-08/08-04-partial-correlation.py) — Partial correlation
 
 ### Chapter 9 — Regression: The Claim of Explanation
 
-- [`chapter-09/09-01-the-single-variable-model.py`](chapter-09/09-01-the-single-variable-model.py) — The single-variable model
-- [`chapter-09/09-02-adding-location-and-building-age.py`](chapter-09/09-02-adding-location-and-building-age.py) — Adding location and building age
-- [`chapter-09/09-03-reading-the-model.py`](chapter-09/09-03-reading-the-model.py) — Reading the model
-- [`chapter-09/09-04-making-a-prediction.py`](chapter-09/09-04-making-a-prediction.py) — Making a prediction
+- [`en/chapter-09/09-01-the-single-variable-model.py`](en/chapter-09/09-01-the-single-variable-model.py) — The single-variable model
+- [`en/chapter-09/09-02-adding-location-and-building-age.py`](en/chapter-09/09-02-adding-location-and-building-age.py) — Adding location and building age
+- [`en/chapter-09/09-03-reading-the-model.py`](en/chapter-09/09-03-reading-the-model.py) — Reading the model
+- [`en/chapter-09/09-04-making-a-prediction.py`](en/chapter-09/09-04-making-a-prediction.py) — Making a prediction
 
 ### Chapter 10 — The Illusion of Causation
 
-- [`chapter-10/10-01-the-simpson-paradox-dataset.py`](chapter-10/10-01-the-simpson-paradox-dataset.py) — The Simpson's paradox dataset
-- [`chapter-10/10-02-stratified-analysis.py`](chapter-10/10-02-stratified-analysis.py) — Stratified analysis
+- [`en/chapter-10/10-01-the-simpson-paradox-dataset.py`](en/chapter-10/10-01-the-simpson-paradox-dataset.py) — The Simpson's paradox dataset
+- [`en/chapter-10/10-02-stratified-analysis.py`](en/chapter-10/10-02-stratified-analysis.py) — Stratified analysis
 
 ### Chapter 11 — How Do Charts Lie?
 
-- [`chapter-11/11-01-same-data-two-charts.py`](chapter-11/11-01-same-data-two-charts.py) — Same data, two charts
-- [`chapter-11/11-02-the-truncated-axis.py`](chapter-11/11-02-the-truncated-axis.py) — The truncated axis
+- [`en/chapter-11/11-01-same-data-two-charts.py`](en/chapter-11/11-01-same-data-two-charts.py) — Same data, two charts
+- [`en/chapter-11/11-02-the-truncated-axis.py`](en/chapter-11/11-02-the-truncated-axis.py) — The truncated axis
 
 ### Chapter 12 — Dirty Data, Missing Evidence
 
-- [`chapter-12/12-01-generating-a-dirty-dataset.py`](chapter-12/12-01-generating-a-dirty-dataset.py) — Generating a dirty dataset
-- [`chapter-12/12-02-counting-the-problems.py`](chapter-12/12-02-counting-the-problems.py) — Counting the problems
-- [`chapter-12/12-03-the-raw-age-average.py`](chapter-12/12-03-the-raw-age-average.py) — The raw age average
-- [`chapter-12/12-04-applying-the-decisions.py`](chapter-12/12-04-applying-the-decisions.py) — Applying the decisions
-- [`chapter-12/12-05-missing-gender-two-decisions.py`](chapter-12/12-05-missing-gender-two-decisions.py) — Missing gender: two decisions
-- [`chapter-12/12-06-asserting-the-result.py`](chapter-12/12-06-asserting-the-result.py) — Asserting the result
+- [`en/chapter-12/12-01-generating-a-dirty-dataset.py`](en/chapter-12/12-01-generating-a-dirty-dataset.py) — Generating a dirty dataset
+- [`en/chapter-12/12-02-counting-the-problems.py`](en/chapter-12/12-02-counting-the-problems.py) — Counting the problems
+- [`en/chapter-12/12-03-the-raw-age-average.py`](en/chapter-12/12-03-the-raw-age-average.py) — The raw age average
+- [`en/chapter-12/12-04-applying-the-decisions.py`](en/chapter-12/12-04-applying-the-decisions.py) — Applying the decisions
+- [`en/chapter-12/12-05-missing-gender-two-decisions.py`](en/chapter-12/12-05-missing-gender-two-decisions.py) — Missing gender: two decisions
+- [`en/chapter-12/12-06-asserting-the-result.py`](en/chapter-12/12-06-asserting-the-result.py) — Asserting the result
 
 ### Chapter 13 — A/B Testing and Experimental Design
 
-- [`chapter-13/13-01-can-ninety-people-see-the-difference.py`](chapter-13/13-01-can-ninety-people-see-the-difference.py) — Can ninety people see the difference?
-- [`chapter-13/13-02-how-many-people-do-we-need.py`](chapter-13/13-02-how-many-people-do-we-need.py) — How many people do we need?
-- [`chapter-13/13-03-how-many-looks-make-you-wrong.py`](chapter-13/13-03-how-many-looks-make-you-wrong.py) — How many looks make you wrong?
-- [`chapter-13/13-04-power-analysis.py`](chapter-13/13-04-power-analysis.py) — Power analysis
+- [`en/chapter-13/13-01-can-ninety-people-see-the-difference.py`](en/chapter-13/13-01-can-ninety-people-see-the-difference.py) — Can ninety people see the difference?
+- [`en/chapter-13/13-02-how-many-people-do-we-need.py`](en/chapter-13/13-02-how-many-people-do-we-need.py) — How many people do we need?
+- [`en/chapter-13/13-03-how-many-looks-make-you-wrong.py`](en/chapter-13/13-03-how-many-looks-make-you-wrong.py) — How many looks make you wrong?
+- [`en/chapter-13/13-04-power-analysis.py`](en/chapter-13/13-04-power-analysis.py) — Power analysis
 
 ### Chapter 14 — Writing the Report and Reproducibility
 
-- [`chapter-14/14-01-summary-table-and-data-fingerprint.py`](chapter-14/14-01-summary-table-and-data-fingerprint.py) — Summary table and data fingerprint
-- [`chapter-14/14-02-reproducibility-with-sha256.py`](chapter-14/14-02-reproducibility-with-sha256.py) — Reproducibility with sha256
+- [`en/chapter-14/14-01-summary-table-and-data-fingerprint.py`](en/chapter-14/14-01-summary-table-and-data-fingerprint.py) — Summary table and data fingerprint
+- [`en/chapter-14/14-02-reproducibility-with-sha256.py`](en/chapter-14/14-02-reproducibility-with-sha256.py) — Reproducibility with sha256
 
 ### Chapter 15 — Data Ethics and the Detective's Responsibility
 
-- [`chapter-15/15-01-identifiable-without-a-name.py`](chapter-15/15-01-identifiable-without-a-name.py) — Identifiable without a name?
-- [`chapter-15/15-02-hiding-by-grouping.py`](chapter-15/15-02-hiding-by-grouping.py) — Hiding by grouping
+- [`en/chapter-15/15-01-identifiable-without-a-name.py`](en/chapter-15/15-01-identifiable-without-a-name.py) — Identifiable without a name?
+- [`en/chapter-15/15-02-hiding-by-grouping.py`](en/chapter-15/15-02-hiding-by-grouping.py) — Hiding by grouping
 
 
 ## Çalıştırma
