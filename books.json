@@ -15,6 +15,22 @@
       "chapters": 18,
       "exercises": 9,
       "code": 54
+    },
+    {
+      "dir": "veri-dedektifi",
+      "title": "Veri Dedektifi",
+      "primary": "tr",
+      "titles": {
+        "tr": "Veri Dedektifi",
+        "en": "The Data Detective"
+      },
+      "langs": [
+        "en",
+        "tr"
+      ],
+      "chapters": 15,
+      "exercises": 15,
+      "code": 96
     }
   ]
 }

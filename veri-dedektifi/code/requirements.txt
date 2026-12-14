@@ -1,0 +1,7 @@
+# Veri Dedektifi — kitaptaki örneklerin bağımlılıkları
+# Kurulum:  pip install -r requirements.txt
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
+statsmodels>=0.14
