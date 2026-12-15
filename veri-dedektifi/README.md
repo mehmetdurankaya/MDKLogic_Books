@@ -27,7 +27,7 @@ Veri her gün önünüze bir iddia koyuyor: "ortalama maaş", "en çok satan ür
 |---|---|
 | Yayın | MDKLogic |
 | Bölümler | 15 |
-| Sayfa / Pages | 206 |
+| Sayfa / Pages | 315 |
 | Dil / Language | Türkçe |
 | Format | EPUB, MOBI, AZW3, TXT, PDF, DOCX |
 | Yıl / Year | 2026 |
@@ -51,7 +51,7 @@ Veri her gün önünüze bir iddia koyuyor: "ortalama maaş", "en çok satan ür
 14. Rapor Yazmak ve Tekrarlanabilirlik
 15. Veri Etiği ve Dedektifin Sorumluluğu
 
-**Arka bölümler:** Sonsöz: Dedektif Olarak Kalmak · Kaynakça ve İleri Okumalar · Laboratuvar Dizini
+**Arka bölümler:** Sonsöz: Dedektif Olarak Kalmak · Kaynakça ve İleri Okumalar · Laboratuvar Dizini · Teşekkür · Yazar Hakkında
 
 ## Alıştırmalar
 

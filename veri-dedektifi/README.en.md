@@ -27,7 +27,7 @@ Every day data hands you a claim: "the average salary", "the best-selling produc
 |---|---|
 | Publisher | MDKLogic |
 | Chapters | 15 |
-| Pages | 214 |
+| Pages | 327 |
 | Language | English |
 | Formats | EPUB, MOBI, AZW3, TXT, PDF, DOCX |
 | Year | 2026 |
@@ -51,7 +51,7 @@ Every day data hands you a claim: "the average salary", "the best-selling produc
 14. Writing the Report and Reproducibility
 15. Data Ethics and the Detective's Responsibility
 
-**Back matter:** Afterword: Staying a Detective · Bibliography and Further Reading · Lab Index
+**Back matter:** Afterword: Staying a Detective · Bibliography and Further Reading · Lab Index · Acknowledgments · About the Author
 
 ## Exercises
 
