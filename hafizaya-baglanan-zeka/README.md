@@ -56,98 +56,25 @@ Yapay zekâ her şeyi bilir ama hiçbir şeyi hatırlamaz — çünkü konuşma 
 
 ## Alıştırmalar
 
-*Kitaptaki tüm uygulama alıştırmaları, bölüm sırasıyla.*
+Her bölümün alıştırmaları kendi sayfasında: başlığa tıklayın, yalnızca o bölümün
+görevleri açılır. Hepsini bir arada görmek için
+[alıştırma dizini](exercises/README.md).
 
-### 1. Merhaba, Ben Bir Dil Modeliyim — Ama Sizi Hatırlamıyorum
+- [1. Merhaba, Ben Bir Dil Modeliyim — Ama Sizi Hatırlamıyorum](exercises/01-unutkan-zeka.md) — 1 alıştırma
+- [2. İnsan Nasıl Hatırlar, Makine Neden Hatırlamaz](exercises/02-insan-hafizasi.md) — 1 alıştırma
+- [3. Bağlam Penceresi: Zekânın Masası Ne Kadar Büyük?](exercises/03-baglam-penceresi.md) — 1 alıştırma
+- [4. Kelimeler Sayıya Dönüşünce: Gömme Vektörleri](exercises/04-gomme-vektoru.md) — 1 alıştırma
+- [6. Bir Kitabı Nasıl Bölersin: Parçalama Sanatı](exercises/06-parcalama.md) — 1 alıştırma
+- [7. Hafızanın Dolabı: Vektör Veritabanları](exercises/07-vektor-veritabani.md) — 1 alıştırma
+- [8. İlk Çalışan Sistem: Otuz Satırda Hafıza](exercises/08-ilk-rag.md) — 1 alıştırma
+- [9. Doğru Parçayı Bulmak: Getirme Kalitesi](exercises/09-getirme-kalitesi.md) — 1 alıştırma
+- [10. Modelin Eline Ne Veriyoruz: Prompt ve Dayanak](exercises/10-uretim-ve-prompt.md) — 1 alıştırma
 
-Kullandığınız herhangi bir dil modeline şunu sorun:
-
-1. "Benim adım X, bugün İzmir'de hava nasıl?" Ardından aynı sohbette ekleyin:
-   "Adımı hatırlıyor musun?"
-2. Sohbeti kapatıp yeni bir sohbet açın. "Benim adımı hatırlıyor musun?" diye sorun.
-3. İkinci denemede bir şirket süreç belgesi yükleyip, belgede açıkça yazan bir
-   maddeyi sorun. Sonra o belgeyi kaldırıp aynı soruyu tekrar sorun.
-
-Göreceğiniz şey şu: aynı konuşma içinde bilgi tutulabiliyor, konuşma bitince
-kayboluyor. Belge yüklüyken cevap isabetli, belge yokken genel bir tahmine dönüyor.
-
-### 2. İnsan Nasıl Hatırlar, Makine Neden Hatırlamaz
-
-Deney 1 — Yeniden yazma. On beş yıl önceki bir günü hatırlayın. Ayrıntıları
-yazın: nerede, kiminle, ne giymiştiniz, ne konuşmuştunuz. Bir hafta sonra aynı günü
-yeniden yazın. İki metni karşılaştırın. Farklar sizin hafızanızın "kayıt" değil
-"yeniden kurma" olduğunun kanıtıdır.
-
-Deney 2 — İpucu. Aklınıza bir kelime getirin (örneğin "deniz"). Otuz saniye
-boyunca onunla ilgili ne gelirse not edin. Sonra "deniz" yerine "tuz" ile başlayın.
-Aynı ağın farklı dallarına girdiğinizi göreceksiniz. Başlangıç noktası, gideceğiniz
-yeri belirliyor.
-
-Deney 3 — Bağlam. Bir arkadaşınıza çocukluk şehrini sorun. Sonra ona o şehirde
-bir sokak adı verin. İkinci durumda çok daha fazla ayrıntı anlatacaktır. Bağlam,
-aramayı açıyor.
-
-### 3. Bağlam Penceresi: Zekânın Masası Ne Kadar Büyük?
-
-Deney 1 — Token sayın. Bir metin parçasını modelin tokenizer'ıyla sayın. Aynı
-metnin kelime sayısıyla token sayısı arasındaki farkı görün. Türkçede farkın
-İngilizceden büyük olduğunu fark edeceksiniz.
-
-Deney 2 — Sessiz kesme. Uzun bir belgeyi modele verin ve belgenin ortasındaki bir
-ayrıntıyı sorun. Sonra aynı ayrıntıyı belgenin başına taşıyıp tekrar sorun. İki
-cevabı karşılaştırın. Fark, pencerenin değil düzenin sonucu.
-
-Deney 3 — Gürültü. Aynı soruyu önce 3 parçayla, sonra 20 parçayla sorun. 20
-parçayla cevabın daha iyi olmadığını, hatta bazen bozulduğunu göreceksiniz. Fazla
-bağlam, daha iyi bağlam değil.
-
-### 4. Kelimeler Sayıya Dönüşünce: Gömme Vektörleri
-
-Karar tablosu. Kendi projeniz için dört satırı doldurun: dil, metin uzunluğu,
-çalışma yeri, çapraz dil ihtiyacı. Sonra üç aday modeli aynı 20 soruyla test edin.
-Hangisinin doğru parçayı ilk 3'e soktuğunu sayın. Seçimi ölçüm yapsın, popülerlik
-değil.
-
-### 6. Bir Kitabı Nasıl Bölersin: Parçalama Sanatı
-
-Sıralama: Eğer belgenizde başlık/madde varsa yapı tabanlı seçin. Yoksa cümle
-tabanlı. Sabit boyutu yalnızca ilk deneme için kullanın. Anlamsal parçalamayı, diğer
-üçü ölçüldükten ve yetersiz kaldıktan sonra deneyin.
-
-### 7. Hafızanın Dolabı: Vektör Veritabanları
-
-Plan: İndeksi iki kopya hâlinde tutun: canlı ve gölge. Yeni kopyayı arka planda
-kurun, hazır olunca tek adımda geçin. Böylece kesinti olmaz ve geri dönüş kapısı açık
-kalır.
-
-### 8. İlk Çalışan Sistem: Otuz Satırda Hafıza
-
-RAG hatalarını ayırmanın tek yolu, **ara adımı görmek**tir. Cevaba bakıp "kötü" demek
-işe yaramaz. Getirilen parçalara bakmak gerekir. Parça doğruysa sorun üretimde; parça
-yanlışsa sorun getirmede.
-
-### 9. Doğru Parçayı Bulmak: Getirme Kalitesi
-
-Sıra her zaman aynı: önce hangi şerit olduğunu belirle, sonra o şeridin çözümünü uygula.
-Şeridi belirlemeden çözüm uygulamak, ilaçları karıştırmak gibi.
-
-### 10. Modelin Eline Ne Veriyoruz: Prompt ve Dayanak
-
-Doğruluk yüksek, sadakat düşük olabilir. Yani cevap doğru ama kaynak onu desteklemiyor.
-Bu, en sinsi durum: sistem doğru cevap veriyor, ama yanlış nedenle. Ve kaynak
-değiştiğinde cevap da bozulur.
-
-<sub>9 alıştırma</sub>
-
-## Kitabı edin
-
-- Baskı ve e-kitap: yakında.
-
-- [mdklogic.com](https://mdklogic.com)
+<sub>9 görev · 9 bölüm</sub>
 
 ## Kod
 
-Kodun tamamı klasörde: [`code/`](code/README.md) — **54 Python dosyası**, 9 bölüm.
+Kodun tamamı klasörde: [`code/`](code/README.md) — **54 Python dosyası**, 9 bölüm, iki dilde.
 
 | Bölüm | Python | Klasör |
 |---|---|---|
@@ -165,7 +92,11 @@ Kodun tamamı klasörde: [`code/`](code/README.md) — **54 Python dosyası**, 9
 
 © 2026 Mehmet Duran Kaya. Tüm hakları saklıdır.
 
-Alıştırmalar ve metin, kitabı edinenlerin kendi projelerinde kullanması için paylaşılmıştır; izinsiz çoğaltılıp satılamaz.
+Burada kitabın **tam metni yoktur**. Yalnızca tanıtım bilgisi, bölüm alıştırmaları
+ve kitaptaki örnek Python kodları paylaşılmıştır. Alıştırmalar ve kod, kitabı
+edinenlerin kendi projelerinde kullanması için açıktır; izinsiz çoğaltılıp
+satılamaz, kitap yerine geçecek şekilde dağıtılamaz. Kitabın metni, dosyaları ve
+kapak tasarımı ayrıca yayımlanacaktır.
 
 <p align="center">
   <img src="assets/logo.svg" alt="MDKLogic" width="88">

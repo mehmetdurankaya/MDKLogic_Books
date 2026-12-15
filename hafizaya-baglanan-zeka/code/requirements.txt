@@ -1,6 +1,5 @@
-# Kitaptaki örneklerin çalışması için
-# Örneklerin bir kısmı kitapta tanımlanan `client` nesnesine başvurur;
-# onu kendi model/sağlayıcı sarmalayıcınızla sağlayın (bkz. Bölüm 8).
+# Hafızaya Bağlanan Zekâ — kitaptaki örneklerin bağımlılıkları
+# Kurulum:  pip install -r requirements.txt
 numpy>=1.24
-rank-bm25>=0.2.2   # Bölüm 11 (sözcüksel arama)
-sentence-transformers>=2.2  # Bölüm 11 (cross-encoder)
+rank-bm25>=0.2.2            # Bölüm 11 — sözcüksel arama
+sentence-transformers>=2.2  # Bölüm 11 — cross-encoder

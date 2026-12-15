@@ -1,10 +1,10 @@
 # Hafızaya Bağlanan Zekâ — Bölüm 14: Gizlilik, Güvenlik ve Telif
 # Maskeleme ve takma ad: en ucuz önlem
-# Kaynak: chapters/tr/14-gizlilik-guvenlik.md, satır 94
+# Kaynak: chapters/tr/14-gizlilik-guvenlik.md, satır 95
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
-# Not: Kitaptaki parçalar birebir alınmıştır; bir kısmı kitapta
-#   tanımlanan nesnelere (client, vecs, meta) başvurur.
+# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
+#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
 
 import re
 

@@ -1,10 +1,10 @@
-# Intelligence That Remembers — Bölüm 14: Privacy, Security and Copyright
+# Intelligence That Remembers — Chapter 14: Privacy, Security and Copyright
 # The alias map: putting it back
-# Kaynak: chapters/en/14-gizlilik-guvenlik.md, satır 125
+# Kaynak: chapters/en/14-gizlilik-guvenlik.md, satır 126
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
-# Not: Kitaptaki parçalar birebir alınmıştır; bir kısmı kitapta
-#   tanımlanan nesnelere (client, vecs, meta) başvurur.
+# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
+#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
 
 def unmask(answer, mapping):
     for alias, real in mapping.items():

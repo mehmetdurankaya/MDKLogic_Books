@@ -1,10 +1,10 @@
-# Intelligence That Remembers — Bölüm 7: The Memory's Cupboard: Vector Databases
+# Intelligence That Remembers — Chapter 7: The Memory's Cupboard: Vector Databases
 # The thirty-line alternative
-# Kaynak: chapters/en/07-vektor-veritabani.md, satır 725
+# Kaynak: chapters/en/07-vektor-veritabani.md, satır 726
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
-# Not: Kitaptaki parçalar birebir alınmıştır; bir kısmı kitapta
-#   tanımlanan nesnelere (client, vecs, meta) başvurur.
+# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
+#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
 
 import numpy as np
 

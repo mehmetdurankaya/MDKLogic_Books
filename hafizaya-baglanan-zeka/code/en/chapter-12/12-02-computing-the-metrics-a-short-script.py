@@ -1,10 +1,10 @@
-# Intelligence That Remembers — Bölüm 12: "It Works Fine" Is Not Enough: Evaluation
+# Intelligence That Remembers — Chapter 12: "It Works Fine" Is Not Enough: Evaluation
 # Computing the metrics: a short script
-# Kaynak: chapters/en/12-degerlendirme.md, satır 699
+# Kaynak: chapters/en/12-degerlendirme.md, satır 700
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
-# Not: Kitaptaki parçalar birebir alınmıştır; bir kısmı kitapta
-#   tanımlanan nesnelere (client, vecs, meta) başvurur.
+# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
+#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
 
 def evaluate(system, test_set):
     result = {"correct": 0, "faithful": 0, "invented": 0, "recall5": 0}

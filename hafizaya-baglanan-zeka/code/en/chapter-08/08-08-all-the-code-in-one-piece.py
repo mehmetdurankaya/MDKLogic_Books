@@ -1,10 +1,10 @@
-# Intelligence That Remembers — Bölüm 8: The First Working System: Memory in Thirty Lines
+# Intelligence That Remembers — Chapter 8: The First Working System: Memory in Thirty Lines
 # All the code, in one piece
-# Kaynak: chapters/en/08-ilk-rag.md, satır 723
+# Kaynak: chapters/en/08-ilk-rag.md, satır 724
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
-# Not: Kitaptaki parçalar birebir alınmıştır; bir kısmı kitapta
-#   tanımlanan nesnelere (client, vecs, meta) başvurur.
+# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
+#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
 
 import glob, json, numpy as np
 
