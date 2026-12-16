@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 13: A/B Testi ve Deney Tasarımı
 # 90 kişiyle farkı görebilir miyiz?
-# Kaynak: chapters/tr/13-ab-testi.md, satır 143
+# Kaynak: chapters/tr/13-ab-testi.md, satır 145
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

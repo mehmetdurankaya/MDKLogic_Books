@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 12: Dirty Data, Missing Evidence
 # Asserting the result
-# Kaynak: chapters/en/12-kirli-veri.md, satır 304
+# Kaynak: chapters/en/12-kirli-veri.md, satır 306
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

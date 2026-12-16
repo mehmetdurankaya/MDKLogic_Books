@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 2: Veriyi Tanımak
 # Geniş tablo, tek eksen
-# Kaynak: chapters/tr/02-veriyi-tanimak.md, satır 356
+# Kaynak: chapters/tr/02-veriyi-tanimak.md, satır 357
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

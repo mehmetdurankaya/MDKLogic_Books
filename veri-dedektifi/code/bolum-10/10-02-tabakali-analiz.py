@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 10: Nedensellik Yanılsaması
 # Tabakalı analiz
-# Kaynak: chapters/tr/10-nedensellik-tuzagi.md, satır 187
+# Kaynak: chapters/tr/10-nedensellik-tuzagi.md, satır 188
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

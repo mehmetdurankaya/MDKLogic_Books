@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 10: Nedensellik Yanılsaması
 # Simpson paradoksu verisi
-# Kaynak: chapters/tr/10-nedensellik-tuzagi.md, satır 157
+# Kaynak: chapters/tr/10-nedensellik-tuzagi.md, satır 158
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

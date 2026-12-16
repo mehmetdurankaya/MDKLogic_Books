@@ -1,11 +1,12 @@
 # Veri Dedektifi — Bölüm 13: A/B Testi ve Deney Tasarımı
 # Kaç kez bakarsan yanılırsın?
-# Kaynak: chapters/tr/13-ab-testi.md, satır 200
+# Kaynak: chapters/tr/13-ab-testi.md, satır 202
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan
 #   değişkenlere (df, s, rng, model ...) başvurur, tek başına çalışmayabilir.
 
+rng = np.random.default_rng(2)
 p_liste = []
 for i in range(10, 401, 10):
     x = rng.random(i) < 0.10

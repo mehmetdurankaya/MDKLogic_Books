@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 3: Ortalama Yalanı
 # Ortalama, medyan ve mod
-# Kaynak: chapters/tr/03-ortalama-yalani.md, satır 148
+# Kaynak: chapters/tr/03-ortalama-yalani.md, satır 147
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

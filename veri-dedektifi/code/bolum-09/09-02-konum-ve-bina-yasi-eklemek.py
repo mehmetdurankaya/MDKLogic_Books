@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 9: Regresyon: Açıklama İddiası
 # Konum ve bina yaşı eklemek
-# Kaynak: chapters/tr/09-regresyon.md, satır 160
+# Kaynak: chapters/tr/09-regresyon.md, satır 163
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

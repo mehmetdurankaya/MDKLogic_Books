@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 13: A/B Testing and Experimental Design
 # Can ninety people see the difference?
-# Kaynak: chapters/en/13-ab-testi.md, satır 145
+# Kaynak: chapters/en/13-ab-testi.md, satır 148
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

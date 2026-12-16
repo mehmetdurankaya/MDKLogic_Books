@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 5: Probability: The Language of Uncertainty
 # Is the die really fair?
-# Kaynak: chapters/en/05-olasilik.md, satır 164
+# Kaynak: chapters/en/05-olasilik.md, satır 166
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

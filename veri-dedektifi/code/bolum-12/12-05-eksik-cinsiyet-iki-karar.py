@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 12: Kirli Veri, Eksik Kanıt
 # Eksik cinsiyet: iki karar
-# Kaynak: chapters/tr/12-kirli-veri.md, satır 213
+# Kaynak: chapters/tr/12-kirli-veri.md, satır 216
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

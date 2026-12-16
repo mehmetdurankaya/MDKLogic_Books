@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 15: Data Ethics and the Detective's Responsibility
 # Identifiable without a name?
-# Kaynak: chapters/en/15-veri-etigi.md, satır 131
+# Kaynak: chapters/en/15-veri-etigi.md, satır 141
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

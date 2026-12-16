@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 12: Dirty Data, Missing Evidence
 # Generating a dirty dataset
-# Kaynak: chapters/en/12-kirli-veri.md, satır 145
+# Kaynak: chapters/en/12-kirli-veri.md, satır 147
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

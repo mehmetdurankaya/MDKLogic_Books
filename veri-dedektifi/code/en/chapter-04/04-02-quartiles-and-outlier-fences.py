@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 4: Distributions: The Shape of Data
 # Quartiles and outlier fences
-# Kaynak: chapters/en/04-dagilimlar.md, satır 171
+# Kaynak: chapters/en/04-dagilimlar.md, satır 172
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 6: Örneklemden Evrene
 # Güven aralığı
-# Kaynak: chapters/tr/06-orneklemden-evrene.md, satır 185
+# Kaynak: chapters/tr/06-orneklemden-evrene.md, satır 194
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

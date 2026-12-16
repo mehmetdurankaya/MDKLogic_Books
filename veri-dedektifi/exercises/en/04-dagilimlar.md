@@ -13,9 +13,9 @@
 3. How would you explain "p99 latency is 200 ms" to a friend who knows no statistics? Write it
    in two sentences.
 
-**Thinking task.** On an exam the class mean is 70, the median is 70, but the distribution comes
-out bimodal: one group around 45, another around 90. If the teacher writes only "average 70" on
-this class, what have they hidden? How could they use that information?
+**Thinking task.** On an exam the class mean is 68, but the distribution comes out bimodal: one
+group around 45, another around 90. If the teacher writes only "average 68" on this class, what have
+they hidden? How could they use that information?
 
 ---
 

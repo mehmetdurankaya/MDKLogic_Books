@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 6: From Sample to Population
 # Confidence interval
-# Kaynak: chapters/en/06-orneklemden-evrene.md, satır 184
+# Kaynak: chapters/en/06-orneklemden-evrene.md, satır 191
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

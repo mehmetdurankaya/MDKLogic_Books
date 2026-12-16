@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 15: Veri Etiği ve Dedektifin Sorumluluğu
 # Gruplayarak gizlemek
-# Kaynak: chapters/tr/15-veri-etigi.md, satır 163
+# Kaynak: chapters/tr/15-veri-etigi.md, satır 172
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

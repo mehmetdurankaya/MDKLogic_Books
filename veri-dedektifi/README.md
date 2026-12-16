@@ -17,9 +17,9 @@ Veri her gün önünüze bir iddia koyuyor: "ortalama maaş", "en çok satan ür
 ### Kime hitap ediyor
 
 - Veri okuryazarlığını sıfırdan öğrenmek isteyen yetişkinler
-- {'Öğrenciler ve öğretmenler': 'ders ile gerçek hayat arasındaki köprü'}
-- {'Yazılımcılar': 'pandas ve scipy ile istatistiği pratiğe dökmek isteyenler'}
-- {'Karar vericiler': 'önüne gelen rapora güvenip güvenemeyeceğini bilmek isteyenler'}
+- Öğrenciler ve öğretmenler: ders ile gerçek hayat arasındaki köprü
+- Yazılımcılar: pandas ve scipy ile istatistiği pratiğe dökmek isteyenler
+- Karar vericiler: önüne gelen rapora güvenip güvenemeyeceğini bilmek isteyenler
 
 ## Künye
 
@@ -27,9 +27,11 @@ Veri her gün önünüze bir iddia koyuyor: "ortalama maaş", "en çok satan ür
 |---|---|
 | Yayın | MDKLogic |
 | Bölümler | 15 |
-| Sayfa / Pages | 315 |
+| Sayfa / Pages | 316 |
 | Dil / Language | Türkçe |
-| Format | EPUB, MOBI, AZW3, TXT, PDF, DOCX |
+| Sürüm / Edition | 2026, 1. sürüm (dijital) |
+| ISBN | Kullanılmıyor (dijital yayın) |
+| Format | EPUB, MOBI, AZW3, TXT, PDF, DOCX, HTML |
 | Yıl / Year | 2026 |
 | Web | [mdklogic.com](https://mdklogic.com) |
 
@@ -79,7 +81,7 @@ görevleri açılır. Hepsini bir arada görmek için
 
 ## Kod
 
-Kodun tamamı klasörde: [`code/`](code/README.md) — **96 Python dosyası**, 15 bölüm, iki dilde.
+Kodun tamamı klasörde: [`code/`](code/README.md) — **98 Python dosyası**, 15 bölüm, iki dilde.
 
 | Bölüm | Python | Klasör |
 |---|---|---|
@@ -96,7 +98,7 @@ Kodun tamamı klasörde: [`code/`](code/README.md) — **96 Python dosyası**, 1
 | 10. Nedensellik Yanılsaması | 2 | [`code/bolum-10/`](code/bolum-10/) |
 | 11. Grafikler Nasıl Yalan Söyler? | 2 | [`code/bolum-11/`](code/bolum-11/) |
 | 12. Kirli Veri, Eksik Kanıt | 6 | [`code/bolum-12/`](code/bolum-12/) |
-| 13. A/B Testi ve Deney Tasarımı | 4 | [`code/bolum-13/`](code/bolum-13/) |
+| 13. A/B Testi ve Deney Tasarımı | 5 | [`code/bolum-13/`](code/bolum-13/) |
 | 14. Rapor Yazmak ve Tekrarlanabilirlik | 2 | [`code/bolum-14/`](code/bolum-14/) |
 | 15. Veri Etiği ve Dedektifin Sorumluluğu | 2 | [`code/bolum-15/`](code/bolum-15/) |
 

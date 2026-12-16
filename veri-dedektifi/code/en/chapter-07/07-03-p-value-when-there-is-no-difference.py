@@ -6,6 +6,7 @@
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan
 #   değişkenlere (df, s, rng, model ...) başvurur, tek başına çalışmayabilir.
 
+rng = np.random.default_rng(123)
 counter = 0
 for _ in range(500):
     x = rng.normal(0, 1, 20)

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 11: How Do Charts Lie?
 # The truncated axis
-# Kaynak: chapters/en/11-grafik-yalanlari.md, satır 164
+# Kaynak: chapters/en/11-grafik-yalanlari.md, satır 163
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 8: Correlation: Those Who Walk Together
 # Partial correlation
-# Kaynak: chapters/en/08-korelasyon.md, satır 229
+# Kaynak: chapters/en/08-korelasyon.md, satır 231
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

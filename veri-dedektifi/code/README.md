@@ -11,7 +11,7 @@ alınmıştır; başlığında bölüm, başlık ve kaynak satır numarası yaza
 kitapta tanımlanan değişkenlere (`df`, `s`, `rng`, `model`) başvurur; bu yüzden
 tek başına değil, ait olduğu bölümün sırasıyla çalıştırılmalıdır.
 
-Toplam dosya: **96** (tr: 48, en: 48)
+Toplam dosya: **98** (tr: 49, en: 49)
 
 ## Türkçe
 
@@ -100,6 +100,7 @@ Toplam dosya: **96** (tr: 48, en: 48)
 - [`bolum-13/13-02-kac-kisi-gerekli.py`](bolum-13/13-02-kac-kisi-gerekli.py) — Kaç kişi gerekli?
 - [`bolum-13/13-03-kac-kez-bakarsan-yanilirsin.py`](bolum-13/13-03-kac-kez-bakarsan-yanilirsin.py) — Kaç kez bakarsan yanılırsın?
 - [`bolum-13/13-04-guc-analizi.py`](bolum-13/13-04-guc-analizi.py) — Güç analizi
+- [`bolum-13/13-05-orneklem-buyuklugunu-hesaplamak.py`](bolum-13/13-05-orneklem-buyuklugunu-hesaplamak.py) — Örneklem büyüklüğünü hesaplamak
 
 ### Bölüm 14 — Rapor Yazmak ve Tekrarlanabilirlik
 
@@ -200,6 +201,7 @@ Toplam dosya: **96** (tr: 48, en: 48)
 - [`en/chapter-13/13-02-how-many-people-do-we-need.py`](en/chapter-13/13-02-how-many-people-do-we-need.py) — How many people do we need?
 - [`en/chapter-13/13-03-how-many-looks-make-you-wrong.py`](en/chapter-13/13-03-how-many-looks-make-you-wrong.py) — How many looks make you wrong?
 - [`en/chapter-13/13-04-power-analysis.py`](en/chapter-13/13-04-power-analysis.py) — Power analysis
+- [`en/chapter-13/13-05-calculating-the-sample-size.py`](en/chapter-13/13-05-calculating-the-sample-size.py) — Calculating the sample size
 
 ### Chapter 14 — Writing the Report and Reproducibility
 

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 15: Data Ethics and the Detective's Responsibility
 # Hiding by grouping
-# Kaynak: chapters/en/15-veri-etigi.md, satır 161
+# Kaynak: chapters/en/15-veri-etigi.md, satır 171
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

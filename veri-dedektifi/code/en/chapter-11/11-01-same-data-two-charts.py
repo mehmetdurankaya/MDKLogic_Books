@@ -6,8 +6,6 @@
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan
 #   değişkenlere (df, s, rng, model ...) başvurur, tek başına çalışmayabilir.
 
-import matplotlib
-matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]
@@ -22,4 +20,5 @@ a2.plot(months, sales)
 a2.set_ylim(100, 107)
 a2.set_title("Misleading: truncated axis")
 
-plt.savefig("build/lab/ch11_example.png", dpi=80)
+plt.savefig("ch11_example.png", dpi=80)
+plt.show()

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 12: Kirli Veri, Eksik Kanıt
 # Kirli bir veri seti üretmek
-# Kaynak: chapters/tr/12-kirli-veri.md, satır 143
+# Kaynak: chapters/tr/12-kirli-veri.md, satır 146
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 7: Hipotez Testi: Şans mı, Gerçek mi?
 # İki grubu karşılaştırmak
-# Kaynak: chapters/tr/07-hipotez-testi.md, satır 162
+# Kaynak: chapters/tr/07-hipotez-testi.md, satır 163
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

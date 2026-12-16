@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 8: Korelasyon: Birlikte Yürüyenler
 # Kısmi korelasyon
-# Kaynak: chapters/tr/08-korelasyon.md, satır 230
+# Kaynak: chapters/tr/08-korelasyon.md, satır 233
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

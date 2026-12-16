@@ -17,7 +17,7 @@ Every day data hands you a claim: "the average salary", "the best-selling produc
 ### Who it is for
 
 - Adults learning data literacy from scratch
-- {'Students and teachers': 'a bridge between the classroom and real life'}
+- Students and teachers: a bridge between the classroom and real life
 - Developers who want to put statistics to work with pandas and scipy
 - Decision makers who need to know whether a report can be trusted
 
@@ -27,9 +27,11 @@ Every day data hands you a claim: "the average salary", "the best-selling produc
 |---|---|
 | Publisher | MDKLogic |
 | Chapters | 15 |
-| Pages | 327 |
+| Pages | 333 |
 | Language | English |
-| Formats | EPUB, MOBI, AZW3, TXT, PDF, DOCX |
+| Edition | 2026, 1st edition (digital) |
+| ISBN | Not used (digital publication) |
+| Formats | EPUB, MOBI, AZW3, TXT, PDF, DOCX, HTML |
 | Year | 2026 |
 | Web | [mdklogic.com](https://mdklogic.com) |
 
@@ -79,7 +81,7 @@ them in one place.
 
 ## Code
 
-All the code: [`code/`](code/README.md) — **96 Python files**, 15 chapters, in two languages.
+All the code: [`code/`](code/README.md) — **98 Python files**, 15 chapters, in two languages.
 
 | Chapter | Python | Folder |
 |---|---|---|
@@ -96,7 +98,7 @@ All the code: [`code/`](code/README.md) — **96 Python files**, 15 chapters, in
 | 10. The Illusion of Causation | 2 | [`code/en/chapter-10/`](code/en/chapter-10/) |
 | 11. How Do Charts Lie? | 2 | [`code/en/chapter-11/`](code/en/chapter-11/) |
 | 12. Dirty Data, Missing Evidence | 6 | [`code/en/chapter-12/`](code/en/chapter-12/) |
-| 13. A/B Testing and Experimental Design | 4 | [`code/en/chapter-13/`](code/en/chapter-13/) |
+| 13. A/B Testing and Experimental Design | 5 | [`code/en/chapter-13/`](code/en/chapter-13/) |
 | 14. Writing the Report and Reproducibility | 2 | [`code/en/chapter-14/`](code/en/chapter-14/) |
 | 15. Data Ethics and the Detective's Responsibility | 2 | [`code/en/chapter-15/`](code/en/chapter-15/) |
 

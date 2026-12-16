@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 4: Dağılımlar: Verinin Şekli
 # 68-95-99,7 kuralı
-# Kaynak: chapters/tr/04-dagilimlar.md, satır 192
+# Kaynak: chapters/tr/04-dagilimlar.md, satır 193
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

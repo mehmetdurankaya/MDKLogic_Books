@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 10: The Illusion of Causation
 # The Simpson's paradox dataset
-# Kaynak: chapters/en/10-nedensellik-tuzagi.md, satır 155
+# Kaynak: chapters/en/10-nedensellik-tuzagi.md, satır 156
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

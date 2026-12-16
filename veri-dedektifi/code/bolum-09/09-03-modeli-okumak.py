@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 9: Regresyon: Açıklama İddiası
 # Modeli okumak
-# Kaynak: chapters/tr/09-regresyon.md, satır 176
+# Kaynak: chapters/tr/09-regresyon.md, satır 179
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

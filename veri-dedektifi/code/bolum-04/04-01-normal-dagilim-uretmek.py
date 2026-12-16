@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 4: Dağılımlar: Verinin Şekli
 # Normal dağılım üretmek
-# Kaynak: chapters/tr/04-dagilimlar.md, satır 151
+# Kaynak: chapters/tr/04-dagilimlar.md, satır 152
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 5: Olasılık: Belirsizliğin Dili
 # Zar gerçekten adil mi?
-# Kaynak: chapters/tr/05-olasilik.md, satır 160
+# Kaynak: chapters/tr/05-olasilik.md, satır 162
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

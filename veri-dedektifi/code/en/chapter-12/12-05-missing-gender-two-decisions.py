@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 12: Dirty Data, Missing Evidence
 # Missing gender: two decisions
-# Kaynak: chapters/en/12-kirli-veri.md, satır 215
+# Kaynak: chapters/en/12-kirli-veri.md, satır 217
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

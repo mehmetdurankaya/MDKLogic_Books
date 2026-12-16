@@ -6,8 +6,6 @@
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan
 #   değişkenlere (df, s, rng, model ...) başvurur, tek başına çalışmayabilir.
 
-import matplotlib
-matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 aylar = ["Oca", "Şub", "Mar", "Nis", "May", "Haz"]
@@ -22,4 +20,5 @@ a2.plot(aylar, satis)
 a2.set_ylim(100, 107)
 a2.set_title("Yanıltıcı: eksen kırpılmış")
 
-plt.savefig("build/lab/ch11_ornek.png", dpi=80)
+plt.savefig("ch11_ornek.png", dpi=80)
+plt.show()

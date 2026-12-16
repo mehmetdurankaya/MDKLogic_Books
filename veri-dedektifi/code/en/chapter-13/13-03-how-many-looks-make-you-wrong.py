@@ -1,11 +1,12 @@
 # Veri Dedektifi — Chapter 13: A/B Testing and Experimental Design
 # How many looks make you wrong?
-# Kaynak: chapters/en/13-ab-testi.md, satır 202
+# Kaynak: chapters/en/13-ab-testi.md, satır 205
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan
 #   değişkenlere (df, s, rng, model ...) başvurur, tek başına çalışmayabilir.
 
+rng = np.random.default_rng(2)
 p_list = []
 for i in range(10, 401, 10):
     x = rng.random(i) < 0.10

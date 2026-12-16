@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 4: Distributions: The Shape of Data
 # Generating a normal distribution
-# Kaynak: chapters/en/04-dagilimlar.md, satır 152
+# Kaynak: chapters/en/04-dagilimlar.md, satır 153
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

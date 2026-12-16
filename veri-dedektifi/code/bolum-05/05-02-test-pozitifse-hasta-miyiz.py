@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 5: Olasılık: Belirsizliğin Dili
 # Test pozitifse hasta mıyız?
-# Kaynak: chapters/tr/05-olasilik.md, satır 190
+# Kaynak: chapters/tr/05-olasilik.md, satır 192
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 5: Probability: The Language of Uncertainty
 # If the test is positive, are we sick?
-# Kaynak: chapters/en/05-olasilik.md, satır 194
+# Kaynak: chapters/en/05-olasilik.md, satır 196
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

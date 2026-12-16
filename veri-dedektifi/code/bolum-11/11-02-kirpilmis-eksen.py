@@ -1,6 +1,6 @@
 # Veri Dedektifi — Bölüm 11: Grafikler Nasıl Yalan Söyler?
 # Kırpılmış eksen
-# Kaynak: chapters/tr/11-grafik-yalanlari.md, satır 166
+# Kaynak: chapters/tr/11-grafik-yalanlari.md, satır 165
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan

@@ -8,9 +8,10 @@
 
 1. Roll a die 20 times. Write down the share of 6s. How far is it from the expected value? Then
    roll 200 times. Did the gap shrink?
-2. At a family clinic a flu test is 80 percent sensitive. During flu season 20 percent of the
-   population has flu. If the test is positive, what is the chance the person actually has flu?
-   Repeat the calculation outside flu season, when only 1 percent have it.
+2. At a family clinic a flu test is 80 percent sensitive and gives a false positive for 5 percent of
+   healthy people. During flu season 20 percent of the population has flu. If the test is positive,
+   what is the chance the person actually has flu? Repeat the calculation outside flu season
+   (1 percent).
 3. Compute the expected value of a lottery ticket. Interpret the result in one sentence: is this an
    investment or an entertainment expense?
 

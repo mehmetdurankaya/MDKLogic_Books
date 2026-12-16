@@ -1,6 +1,6 @@
 # Veri Dedektifi — Chapter 9: Regression: The Claim of Explanation
 # Reading the model
-# Kaynak: chapters/en/09-regresyon.md, satır 179
+# Kaynak: chapters/en/09-regresyon.md, satır 182
 # © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
 #   izinsiz çoğaltıp satamazsınız.
 # Not: Kod kitaptan birebir alınmıştır; bir kısmı önceki bloklarda tanımlanan
