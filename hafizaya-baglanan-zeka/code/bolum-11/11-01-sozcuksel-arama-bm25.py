@@ -1,10 +1,9 @@
 # Hafızaya Bağlanan Zekâ — Bölüm 11: İki Arama Birden: Hibrit Getirme ve Yeniden Sıralama
 # Sözcüksel arama: BM25
 # Kaynak: chapters/tr/11-reranking-hibrit.md, satır 105
-# © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
-#   izinsiz çoğaltıp satamazsınız.
-# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
-#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
+# © 2026 Mehmet Duran Kaya · MDKLogic
+# Lisans: Kendi projelerinizde kullanabilirsiniz; izinsiz çoğaltıp satamazsınız.
+# Not: Kitaptaki parçalar birebir alınmıştır.
 
 from rank_bm25 import BM25Okapi
 

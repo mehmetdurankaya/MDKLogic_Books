@@ -1,10 +1,9 @@
 # Hafızaya Bağlanan Zekâ — Bölüm 8: İlk Çalışan Sistem: Otuz Satırda Hafıza
 # Adım 4: cevabı al
 # Kaynak: chapters/tr/08-ilk-rag.md, satır 218
-# © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
-#   izinsiz çoğaltıp satamazsınız.
-# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
-#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
+# © 2026 Mehmet Duran Kaya · MDKLogic
+# Lisans: Kendi projelerinizde kullanabilirsiniz; izinsiz çoğaltıp satamazsınız.
+# Not: Kitaptaki parçalar birebir alınmıştır.
 
 def answer(question):
     hits = retrieve(question, k=4)

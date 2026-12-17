@@ -1,10 +1,9 @@
 # Hafızaya Bağlanan Zekâ — Bölüm 12: "İyi Çalışıyor" Demek Yetmez: Değerlendirme
 # Metrikleri hesaplamak: kısa bir betik
 # Kaynak: chapters/tr/12-degerlendirme.md, satır 705
-# © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
-#   izinsiz çoğaltıp satamazsınız.
-# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
-#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
+# © 2026 Mehmet Duran Kaya · MDKLogic
+# Lisans: Kendi projelerinizde kullanabilirsiniz; izinsiz çoğaltıp satamazsınız.
+# Not: Kitaptaki parçalar birebir alınmıştır.
 
 def degerlendir(sistem, test_seti):
     sonuc = {"dogru": 0, "sadakat": 0, "uydurma": 0, "recall5": 0}

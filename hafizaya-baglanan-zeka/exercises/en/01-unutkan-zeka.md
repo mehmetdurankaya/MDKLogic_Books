@@ -2,7 +2,7 @@
 
 # Chapter 1 — Hello, I'm a Language Model — But I Don't Remember You
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

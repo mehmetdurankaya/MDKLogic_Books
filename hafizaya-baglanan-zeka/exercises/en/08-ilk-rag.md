@@ -2,7 +2,7 @@
 
 # Chapter 8 — The First Working System: Memory in Thirty Lines
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

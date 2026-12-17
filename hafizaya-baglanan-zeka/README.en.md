@@ -21,13 +21,13 @@ AI knows everything but remembers nothing once the conversation ends. This book 
 - Computer engineering students bridging coursework and production
 - Professionals adding a memory-backed assistant to their workflow
 
-## Colophon
+## Details
 
 | | |
 |---|---|
 | Publisher | MDKLogic |
 | Chapters | 18 |
-| Pages | 523 |
+| Pages | 605 |
 | Language | English |
 | Formats | EPUB, MOBI, AZW3, TXT, PDF, DOCX |
 | Year | 2026 |
@@ -56,25 +56,23 @@ AI knows everything but remembers nothing once the conversation ends. This book 
 
 ## Exercises
 
-Each chapter's exercises live on their own page: click a heading and only that
-chapter's tasks open. See the [exercise index](exercises/en/README.md) for all of
-them in one place.
+Each chapter's exercises live on their own page: click a heading and only that chapter's tasks open. See the [exercise index](exercises/en/README.md) for all of them in one place.
 
-- [1. Hello, I'm a Language Model — But I Don't Remember You](exercises/en/01-unutkan-zeka.md) — 1 exercises
-- [2. How Humans Remember, Why Machines Don't](exercises/en/02-insan-hafizasi.md) — 1 exercises
-- [3. The Context Window: How Big Is Intelligence's Desk?](exercises/en/03-baglam-penceresi.md) — 1 exercises
-- [4. When Words Become Numbers: Embedding Vectors](exercises/en/04-gomme-vektoru.md) — 1 exercises
-- [6. How to Split a Book: The Art of Chunking](exercises/en/06-parcalama.md) — 1 exercises
-- [7. The Memory's Cupboard: Vector Databases](exercises/en/07-vektor-veritabani.md) — 1 exercises
-- [8. The First Working System: Memory in Thirty Lines](exercises/en/08-ilk-rag.md) — 1 exercises
-- [9. Finding the Right Chunk: Retrieval Quality](exercises/en/09-getirme-kalitesi.md) — 1 exercises
-- [10. What We Hand the Model: Prompt and Grounding](exercises/en/10-uretim-ve-prompt.md) — 1 exercises
+- [1. Hello, I'm a Language Model — But I Don't Remember You](exercises/en/01-unutkan-zeka.md) — 1 exercise
+- [2. How Humans Remember, Why Machines Don't](exercises/en/02-insan-hafizasi.md) — 1 exercise
+- [3. The Context Window: How Big Is Intelligence's Desk?](exercises/en/03-baglam-penceresi.md) — 1 exercise
+- [4. When Words Become Numbers: Embedding Vectors](exercises/en/04-gomme-vektoru.md) — 1 exercise
+- [6. How to Split a Book: The Art of Chunking](exercises/en/06-parcalama.md) — 1 exercise
+- [7. The Memory's Cupboard: Vector Databases](exercises/en/07-vektor-veritabani.md) — 1 exercise
+- [8. The First Working System: Memory in Thirty Lines](exercises/en/08-ilk-rag.md) — 1 exercise
+- [9. Finding the Right Chunk: Retrieval Quality](exercises/en/09-getirme-kalitesi.md) — 1 exercise
+- [10. What We Hand the Model: Prompt and Grounding](exercises/en/10-uretim-ve-prompt.md) — 1 exercise
 
 <sub>9 tasks · 9 chapters</sub>
 
 ## Code
 
-All the code: [`code/`](code/README.md) — **54 Python files**, 9 chapters, in two languages.
+All code in one folder: [`code/`](code/README.md) — **54 Python files**, 9 chapters, in two languages.
 
 | Chapter | Python | Files |
 |---|---|---|
@@ -88,15 +86,11 @@ All the code: [`code/`](code/README.md) — **54 Python files**, 9 chapters, in 
 | 14. Privacy, Security and Copyright | 3 | [`code/en/chapter-14/`](code/en/chapter-14/) |
 | 15. The Map of Relations: Graph RAG | 1 | [`code/en/chapter-15/`](code/en/chapter-15/) |
 
-## Copyright and licence
+## Copyright and license
 
 © 2026 Mehmet Duran Kaya. All rights reserved.
 
-The **full text of the book is not published here**. Only the blurb, the chapter
-exercises and the book's sample Python code are shared. Readers of the book may
-use the exercises and code in their own projects; they may not be copied and sold,
-or distributed in place of the book. The manuscript, files and cover artwork are
-published separately.
+The **full text of the book is not published here**. Only the blurb, the chapter exercises and the book's sample Python code are shared. Readers of the book may use the exercises and code in their own projects; they may not be copied and sold, or distributed in place of the book. The manuscript, files and cover artwork are published separately.
 
 <p align="center">
   <img src="assets/logo.svg" alt="MDKLogic" width="88">

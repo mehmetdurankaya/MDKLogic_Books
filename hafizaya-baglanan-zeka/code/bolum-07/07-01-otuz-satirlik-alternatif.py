@@ -1,10 +1,9 @@
 # Hafızaya Bağlanan Zekâ — Bölüm 7: Hafızanın Dolabı: Vektör Veritabanları
 # Otuz satırlık alternatif
 # Kaynak: chapters/tr/07-vektor-veritabani.md, satır 726
-# © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
-#   izinsiz çoğaltıp satamazsınız.
-# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
-#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
+# © 2026 Mehmet Duran Kaya · MDKLogic
+# Lisans: Kendi projelerinizde kullanabilirsiniz; izinsiz çoğaltıp satamazsınız.
+# Not: Kitaptaki parçalar birebir alınmıştır.
 
 import numpy as np
 

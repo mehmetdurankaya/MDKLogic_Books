@@ -2,7 +2,7 @@
 
 # Chapter 7 — The Memory's Cupboard: Vector Databases
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

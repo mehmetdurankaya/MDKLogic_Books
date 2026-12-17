@@ -2,7 +2,7 @@
 
 # Chapter 4 — When Words Become Numbers: Embedding Vectors
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

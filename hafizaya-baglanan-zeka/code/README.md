@@ -6,10 +6,9 @@
 
 [← Kitaba dön](../README.md)
 
-Kitaptaki tüm Python örnekleri, bölüm sırasıyla. Her dosya kitaptan birebir
-alınmıştır; başlığında bölüm, başlık ve kaynak satır numarası yazar. Bir kısmı
-kitapta tanımlanan nesnelere (`client`, `vecs`, `meta`) başvurur; uçtan uca
-çalışan tam iskelet 8. bölümün sonundadır.
+Kitaptaki Python örnekleri, bölüm sırasıyla. Her dosya kitaptan birebir
+alınmıştır; başlığında bölüm, başlık ve kaynak satır numarası yazar.
+Bazı parçalar önceki bölümlerde tanımlanan nesnelere başvurabilir.
 
 Toplam dosya: **54** (tr: 27, en: 27)
 
@@ -69,7 +68,7 @@ Toplam dosya: **54** (tr: 27, en: 27)
 
 - [`bolum-15/15-01-grafik-rag-nasil-calisir-bes-adim.py`](bolum-15/15-01-grafik-rag-nasil-calisir-bes-adim.py) — Grafik RAG nasıl çalışır? Beş adım
 
-> Diğer dil: [`en/`](en/) — aynı kodun İngilizce sürümü.
+> Diğer diller: `en/` — aynı kodun yerelleştirilmiş sürümü.
 
 ## English
 
@@ -127,18 +126,16 @@ Toplam dosya: **54** (tr: 27, en: 27)
 
 - [`en/chapter-15/15-01-how-does-graph-rag-work-five-steps.py`](en/chapter-15/15-01-how-does-graph-rag-work-five-steps.py) — How does graph RAG work? Five steps
 
-
 ## Çalıştırma
 
 ```bash
 cd code && pip install -r requirements.txt
-python bolum-03/03-01-token-saymayi-ogrenmek.py
 ```
 
-Örnekler kitaptaki akışı izler: bir blok öncekinin ürettiği veriyi kullanır.
-Bir bölümün hattını baştan sona çalıştırmak için dosyaları numara sırasıyla,
-tek bir betik gibi çalıştırın. `client.embed(...)` ve `client.chat(...)`
-çağrıları kitapta anlatılan model sarmalayıcısına aittir; kendi sağlayıcınız
-için 8. bölümdeki `embed` / `answer` fonksiyonlarını doldurmanız yeterli.
+Bir dosya başka bölümde tanımlanan nesnelere başvuruyorsa
+önce o bölümün kodunu çalıştırın.
 
+<p align="center">
+  <img src="../assets/logo.svg" alt="MDKLogic" width="88">
+</p>
 <p align="center"><sub>MDKLogic · <a href="https://mdklogic.com">mdklogic.com</a></sub></p>

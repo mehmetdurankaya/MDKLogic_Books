@@ -2,7 +2,7 @@
 
 # Chapter 10 — What We Hand the Model: Prompt and Grounding
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

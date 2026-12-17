@@ -27,7 +27,7 @@ Yapay zekâ her şeyi bilir ama hiçbir şeyi hatırlamaz — çünkü konuşma 
 |---|---|
 | Yayın | MDKLogic |
 | Bölümler | 18 |
-| Sayfa / Pages | 502 |
+| Sayfa / Pages | 585 |
 | Dil / Language | Türkçe |
 | Format | EPUB, MOBI, AZW3, TXT, PDF, DOCX |
 | Yıl / Year | 2026 |
@@ -56,9 +56,7 @@ Yapay zekâ her şeyi bilir ama hiçbir şeyi hatırlamaz — çünkü konuşma 
 
 ## Alıştırmalar
 
-Her bölümün alıştırmaları kendi sayfasında: başlığa tıklayın, yalnızca o bölümün
-görevleri açılır. Hepsini bir arada görmek için
-[alıştırma dizini](exercises/README.md).
+Her bölümün alıştırmaları kendi sayfasında: başlığa tıklayın, yalnızca o bölümün görevleri açılır. Hepsini bir arada görmek için [alıştırma dizini](exercises/README.md).
 
 - [1. Merhaba, Ben Bir Dil Modeliyim — Ama Sizi Hatırlamıyorum](exercises/01-unutkan-zeka.md) — 1 alıştırma
 - [2. İnsan Nasıl Hatırlar, Makine Neden Hatırlamaz](exercises/02-insan-hafizasi.md) — 1 alıştırma
@@ -92,11 +90,7 @@ Kodun tamamı klasörde: [`code/`](code/README.md) — **54 Python dosyası**, 9
 
 © 2026 Mehmet Duran Kaya. Tüm hakları saklıdır.
 
-Burada kitabın **tam metni yoktur**. Yalnızca tanıtım bilgisi, bölüm alıştırmaları
-ve kitaptaki örnek Python kodları paylaşılmıştır. Alıştırmalar ve kod, kitabı
-edinenlerin kendi projelerinde kullanması için açıktır; izinsiz çoğaltılıp
-satılamaz, kitap yerine geçecek şekilde dağıtılamaz. Kitabın metni, dosyaları ve
-kapak tasarımı ayrıca yayımlanacaktır.
+Burada kitabın **tam metni yoktur**. Yalnızca tanıtım bilgisi, bölüm alıştırmaları ve kitaptaki örnek Python kodları paylaşılmıştır. Alıştırmalar ve kod, kitabı edinenlerin kendi projelerinde kullanması için açıktır; izinsiz çoğaltılıp satılamaz, kitap yerine geçecek şekilde dağıtılamaz. Kitabın metni, dosyaları ve kapak tasarımı ayrıca yayımlanacaktır.
 
 <p align="center">
   <img src="assets/logo.svg" alt="MDKLogic" width="88">

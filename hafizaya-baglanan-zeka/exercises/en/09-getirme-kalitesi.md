@@ -2,7 +2,7 @@
 
 # Chapter 9 — Finding the Right Chunk: Retrieval Quality
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

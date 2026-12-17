@@ -1,10 +1,9 @@
 # Hafızaya Bağlanan Zekâ — Bölüm 15: İlişkilerin Haritası: Grafik RAG
 # Grafik RAG nasıl çalışır? Beş adım
 # Kaynak: chapters/tr/15-grafik-rag.md, satır 135
-# © 2026 Mehmet Duran Kaya · MDKLogic — kendi projelerinizde kullanabilirsiniz,
-#   izinsiz çoğaltıp satamazsınız.
-# Not: Kod kitaptan birebir alınmıştır; bir kısmı kitapta tanımlanan
-#   nesnelere (client, vecs, meta) başvurur, tek başına çalışmayabilir.
+# © 2026 Mehmet Duran Kaya · MDKLogic
+# Lisans: Kendi projelerinizde kullanabilirsiniz; izinsiz çoğaltıp satamazsınız.
+# Not: Kitaptaki parçalar birebir alınmıştır.
 
 def ucunculler(metin):
     istem = f"""Metindeki varlıkları ve ilişkileri çıkar.

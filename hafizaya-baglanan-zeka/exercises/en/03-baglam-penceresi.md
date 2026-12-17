@@ -2,7 +2,7 @@
 
 # Chapter 3 — The Context Window: How Big Is Intelligence's Desk?
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

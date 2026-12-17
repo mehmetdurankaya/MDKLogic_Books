@@ -2,7 +2,7 @@
 
 # Chapter 2 — How Humans Remember, Why Machines Don't
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 

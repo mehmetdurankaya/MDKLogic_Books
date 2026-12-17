@@ -2,7 +2,7 @@
 
 # Chapter 6 — How to Split a Book: The Art of Chunking
 
-**Exercises** · 1 tasks
+**Exercises** · 1 task
 
 ---
 
